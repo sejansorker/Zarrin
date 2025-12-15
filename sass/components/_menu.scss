@@ -1,0 +1,50 @@
+.nav_menu{
+   background-color: #fff;
+   position: fixed;
+   left: 0;
+   top: 0;
+   width: 100%;
+   z-index: 999;
+   ul{
+    li{
+        a{
+            padding: 16px 25px !important;
+            font-family: "Raleway", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            color: #150E06;
+        }
+        // :last-child a{
+        //     padding: 16px 48px;
+        //     background-color: #7C4EE4;
+        //     margin-left: 25px;
+        //     font-family: "Raleway", sans-serif;
+        //     font-size: 16px;
+        //     font-weight: 600;
+        //     color: #fff;
+        //     border-radius: 8px;
+        // }
+    }
+   }
+   ul li:last-child a{
+    padding: 16px 48px;
+    background-color: #7C4EE4;
+    margin-left: 25px;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff !important;
+    border-radius: 8px;
+   }
+    // ul li:last-child a{
+       
+    //     padding: 16px 48px;
+    //     background-color: #7C4EE4;
+    //     margin-left: 25px;
+    //     font-family: "Raleway", sans-serif;
+    //     font-size: 16px;
+    //     font-weight: 600;
+    //     color: #fff;
+    //     border-radius: 8px;
+    // }
+}

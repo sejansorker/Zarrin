@@ -1,0 +1,36 @@
+#banner{
+    background-color: #7C4EE4;
+   padding: 202px 0 98px;
+   .ban_text{
+    padding-top: 75px;
+    h1{
+        font-family: "Raleway", sans-serif;
+        font-size: 64px;
+        font-weight: bold;
+        color: #fff;
+        padding-bottom: 28px;
+        padding-right: 50px;
+    }
+    p{
+        font-family: "Raleway", sans-serif;
+        font-size: 16px;
+        font-weight: normal;
+        color: #fff;
+        padding-bottom: 64px;
+       
+    }
+    a{
+        padding: 16px 48px;
+        color: #373737;
+        background-color: #ffff;
+        border-radius: 8px;
+    }
+   }
+    .ban_img{
+        width: 100%;
+        img{
+            width: 100%;
+        }
+    }
+    
+}

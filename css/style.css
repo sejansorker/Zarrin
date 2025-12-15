@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+img {
+  vertical-align: middle;
+}
+
+.nav_menu {
+  background-color: #fff;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+.nav_menu ul li a {
+  padding: 16px 25px !important;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #150E06;
+}
+.nav_menu ul li:last-child a {
+  padding: 16px 48px;
+  background-color: #7C4EE4;
+  margin-left: 25px;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+#banner {
+  background-color: #7C4EE4;
+  padding: 202px 0 98px;
+}
+#banner .ban_text {
+  padding-top: 75px;
+}
+#banner .ban_text h1 {
+  font-family: "Raleway", sans-serif;
+  font-size: 64px;
+  font-weight: bold;
+  color: #fff;
+  padding-bottom: 28px;
+  padding-right: 50px;
+}
+#banner .ban_text p {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #fff;
+  padding-bottom: 64px;
+}
+#banner .ban_text a {
+  padding: 16px 48px;
+  color: #373737;
+  background-color: white;
+  border-radius: 8px;
+}
+#banner .ban_img {
+  width: 100%;
+}
+#banner .ban_img img {
+  width: 100%;
+}
+
+#blog {
+  padding-top: 131px;
+  margin-bottom: 201px;
+}
+#blog .bl_img {
+  width: 100%;
+  position: relative;
+}
+#blog .bl_img img {
+  width: 100%;
+}
+#blog .bl_img .bl_main {
+  position: absolute;
+  left: 0px;
+  bottom: -120px;
+}
+#blog .bl_img .bl_main .bl_text {
+  padding: 32px 104px 42px 32px;
+  background-color: #F5F5F5;
+  border-radius: 16px;
+}
+#blog .bl_img .bl_main .bl_text h4 {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
+#blog .bl_img .bl_main .bl_text h4 span {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #999;
+  padding-left: 8px;
+}
+#blog .bl_img .bl_main .bl_text h2 {
+  font-family: "Raleway", sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  padding-top: 25px;
+  padding-bottom: 7px;
+}
+#blog .bl_img .bl_main .bl_text p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  padding-bottom: 30px;
+  padding-right: 50px;
+}
+#blog .bl_img .bl_main .bl_text a {
+  padding: 9.5px 28px;
+  color: #7C4EE4;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  border: 2px solid #7C4EE4;
+  border-radius: 8px;
+}
+
+#our {
+  padding-bottom: 90px;
+}
+#our .ou_tx h2 {
+  font-family: "Raleway", sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  padding-top: 8px;
+}
+#our .ou_but a {
+  padding: 16px 48px;
+  background-color: #7C4EE4;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 8px;
+}
+
+#vs {
+  padding-bottom: 63px;
+}
+#vs .vs_img {
+  width: 100%;
+}
+#vs .vs_img img {
+  width: 100%;
+}
+#vs .vs_text {
+  padding-left: 50px;
+}
+#vs .vs_text h6 {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #999;
+  padding-bottom: 27px;
+  padding-top: 16px;
+}
+#vs .vs_text h3 {
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  padding-bottom: 13px;
+}
+#vs .vs_text p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  padding-bottom: 61px;
+}
+#vs .vs_text a {
+  padding: 9.5px 28px;
+  border: 2px solid #7C4EE4;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  color: #7C4EE4;
+  border-radius: 8px;
+}
+
+#group {
+  padding-bottom: 98px;
+}
+#group .gro_1 {
+  width: 100%;
+}
+#group .gro_1 img {
+  width: 100%;
+}
+#group .gro_1 h5 {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #999;
+  padding-top: 42px;
+}
+#group .gro_1 h3 {
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  padding: 14px 20px 7px 0;
+}
+#group .gro_1 p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  padding-bottom: 0px;
+  padding-right: 30px;
+}
+#group .gro_1 a {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #7C4EE4;
+  text-decoration: underline;
+}
+
+#our1 {
+  padding-bottom: 70px;
+}
+#our1 .ou_tx1 h2 {
+  font-family: "Raleway", sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  padding-top: 8px;
+}
+#our1 .ou_but1 a {
+  padding: 16px 48px;
+  background-color: #7C4EE4;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 8px;
+}
+
+#card {
+  padding-bottom: 191px;
+}
+#card .gro_2 {
+  width: 100%;
+}
+#card .gro_2 img {
+  width: 100%;
+}
+#card .gro_2 h5 {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #999;
+  padding-top: 42px;
+}
+#card .gro_2 h3 {
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  padding: 14px 20px 7px 0;
+}
+#card .gro_2 p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  padding-bottom: 0px;
+  padding-right: 30px;
+}
+#card .gro_2 a {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #7C4EE4;
+  text-decoration: underline;
+}
+#card .ex {
+  padding-top: 40px;
+}
+
+#last {
+  background-color: #7C4EE4;
+  padding: 123px 0 132px;
+}
+#last .ex_main {
+  padding-right: 50px;
+}
+#last .ex_main h2 {
+  font-family: "Raleway", sans-serif;
+  font-size: 52px;
+  font-weight: bold;
+  color: #fff;
+  padding-bottom: 48px;
+}
+#last .ex_main form input {
+  padding: 18px 100px 18px 23px;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #5A7184;
+  border: none;
+  border-radius: 8px;
+}
+#last .ex_main button {
+  padding: 16px 36px 16px 32px;
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #FFFFFF;
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 8px;
+}
+#last .ex_main p {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #BBBBBB;
+  padding: 0 130px;
+  padding-top: 24px;
+}
+
+#footer {
+  padding-top: 51px;
+  margin-bottom: 40px;
+}
+#footer .uuuu {
+  border-bottom: 2px solid #7C4EE4;
+}
+#footer .uuuu .food_main .mini {
+  padding: 40px 0;
+}
+#footer .uuuu .food_main .mini ul li {
+  display: inline-block;
+}
+#footer .uuuu .food_main .mini ul li a {
+  padding: 0 20px;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #150E06;
+}
+#footer .uuuu .food_main .i_c {
+  padding-bottom: 40px;
+}
+#footer .uuuu .food_main .i_c a {
+  padding: 9px 12px;
+  background-color: #7C4EE4;
+  border-radius: 50%;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+#footer .sss {
+  padding-top: 40px;
+}
+#footer .sss p {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  color: #150E06;
+}/*# sourceMappingURL=style.css.map */
